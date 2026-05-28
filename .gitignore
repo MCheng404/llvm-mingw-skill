@@ -1,0 +1,12 @@
+*.pdb
+*.profraw
+*.profdata
+*.exe
+*.dll
+*.lib
+*.a
+*.so
+*.dylib
+build/
+.vscode/
+.idea/
